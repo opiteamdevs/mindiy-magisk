@@ -1,0 +1,6 @@
+id=mindiy_battery_limiter
+name=Mindiy Battery Limiter
+version=v1.0
+versionCode=1
+author=arthurdev
+description=Limita a carga em 80%, aguarda cair ate 20% e fica inativo fora do carregador.
